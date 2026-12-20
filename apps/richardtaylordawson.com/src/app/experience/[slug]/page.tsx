@@ -89,6 +89,7 @@ export default async function ExperienceDetailPage({
                 height={56}
                 className="size-14 shrink-0 rounded-[8px] bg-white object-contain p-2"
                 priority
+                unoptimized
               />
               <div>
                 <h1 className="text-balance text-5xl font-semibold leading-[0.98] tracking-normal text-white sm:text-6xl">

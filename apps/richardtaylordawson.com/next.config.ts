@@ -7,6 +7,14 @@ const monorepoRoot = path.join(appRoot, "../..");
 
 const nextConfig: NextConfig = {
   images: {
+    // Each unique (image, width) pair is one Vercel image transformation.
+    // Keep transformed results cached for 31 days (Next 16 defaults to 4 hours,
+    // which re-transforms every image several times a day). Rename a file in
+    // /public instead of overwriting it if you need a new version picked up.
+    minimumCacheTTL: 2678400,
+    // Fewer candidate widths = fewer transformations per image.
+    deviceSizes: [640, 1080, 1920],
+    imageSizes: [128, 256],
     remotePatterns: [
       {
         protocol: "https",
