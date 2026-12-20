@@ -119,7 +119,6 @@ export default function Home() {
                   className="relative z-10 rounded-lg"
                   width={640}
                   height={320}
-                  unoptimized
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 />
               )}

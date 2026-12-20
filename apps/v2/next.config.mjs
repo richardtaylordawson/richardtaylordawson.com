@@ -11,10 +11,46 @@ const nextConfig = {
     minimumCacheTTL: 2678400,
     deviceSizes: [640, 1080, 1920],
     imageSizes: [64, 128, 256],
-    // Remote project previews are served unoptimized, so no remote hosts are
-    // allowed through /_next/image. This also stops anyone using this site as
-    // an image-optimization proxy for other domains.
-    remotePatterns: [],
+    // Only the exact project preview images may be optimized, so this site
+    // can't be used to transform arbitrary images from these domains.
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: 'pwa-shields.richardtaylordawson.com',
+        pathname: '/images/social-share.png',
+        search: '',
+      },
+      {
+        protocol: 'https',
+        hostname: 'calculator.richardtaylordawson.com',
+        pathname: '/images/social-share.png',
+        search: '',
+      },
+      {
+        protocol: 'https',
+        hostname: 'gaming-trivia.richardtaylordawson.com',
+        pathname: '/images/social-share.png',
+        search: '',
+      },
+      {
+        protocol: 'https',
+        hostname: 'giphy-search.richardtaylordawson.com',
+        pathname: '/images/social-share.png',
+        search: '',
+      },
+      {
+        protocol: 'https',
+        hostname: 'www.simplyrootedspa.com',
+        pathname: '/images/social-share.png',
+        search: '',
+      },
+      {
+        protocol: 'https',
+        hostname: 'balancedtaxsolutions.com',
+        pathname: '/images/social-share.png',
+        search: '',
+      },
+    ],
   },
 }
 

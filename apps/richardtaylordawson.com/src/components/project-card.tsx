@@ -41,7 +41,6 @@ export function ProjectCard({
               alt=""
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
-              unoptimized={item.image.startsWith("http")}
               className="project-preview-backdrop"
               aria-hidden="true"
             />
@@ -51,7 +50,6 @@ export function ProjectCard({
                 alt={`${item.title} social share artwork`}
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
-                unoptimized={item.image.startsWith("http")}
                 className="object-contain"
               />
             </div>
