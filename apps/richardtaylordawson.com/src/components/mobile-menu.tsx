@@ -168,6 +168,7 @@ export function MobileMenu({ sections }: MobileMenuProps) {
                             width={16}
                             height={16}
                             className="size-4 shrink-0 rounded-[4px] bg-white object-contain p-0.5"
+                            unoptimized
                           />
                         ) : link.icon ? (
                           <link.icon

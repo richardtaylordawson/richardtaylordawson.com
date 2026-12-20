@@ -21,6 +21,7 @@ export function ExperienceList({ items }: ExperienceListProps) {
               width={40}
               height={40}
               className="size-10 shrink-0 rounded-[8px] bg-white object-contain p-1"
+              unoptimized
             />
             <div className="min-w-0 flex-1">
               <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4">
