@@ -389,7 +389,7 @@ export const experience: ExperienceItem[] = [
           cta: "Visit AudioEye",
         },
         {
-          title: "DABA Agent Study",
+          title: "AI Agent Accessibility Study",
           eyebrow: "AI agent research",
           description:
             "Ran AudioEye's study of how website accessibility affects AI agents. Across 1,560 independent runs, agents built on six commercial models attempted 13 real-world tasks on six websites, comparing accessible and inaccessible versions of the same experiences.",
