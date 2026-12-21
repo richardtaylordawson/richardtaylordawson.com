@@ -389,6 +389,43 @@ export const experience: ExperienceItem[] = [
           cta: "Visit AudioEye",
         },
         {
+          title: "DABA Agent Study",
+          eyebrow: "AI agent research",
+          description:
+            "Ran AudioEye's study of how website accessibility affects AI agents. Across 1,560 independent runs, agents built on six commercial models attempted 13 real-world tasks on six websites, comparing accessible and inaccessible versions of the same experiences.",
+          ownership:
+            "Performed the study behind AudioEye's published findings, comparing task completion and token usage across models with accessibility as the variable under test.",
+          impact:
+            "On the site with the most accessibility issues, agents completed 31% of tasks, compared with 96% on an accessible version of the same site. Across the study, the median run used 43% more tokens when accessibility fixes were absent. AudioEye published the results in September 2026.",
+          technologies: [
+            "AI Agents",
+            "LLM Evaluation",
+            "Benchmarking",
+            "Accessibility",
+            "Research",
+          ],
+          href: "https://www.audioeye.com/post/audioeye-study-finds-up-to-68-percent-drop-in-ai-agent-task-completion-on-inaccessible-websites/",
+          cta: "Read the press post",
+        },
+        {
+          title: "Internal QA Agent",
+          eyebrow: "Agentic quality assurance",
+          description:
+            "Built an internal QA agent that works in two modes: on demand in Slack, where the team uses it to QA new content built in the headless CMS, and on a cron schedule, where it runs recurring checks across the AudioEye site to monitor its health.",
+          ownership:
+            "Built the agent across both entry points, connecting the Slack workflow for content QA with the scheduled checks that run across the site.",
+          impact:
+            "Put content QA in a tool the team already uses and added recurring site health checks that do not depend on someone remembering to run them.",
+          technologies: [
+            "AI Agents",
+            "Slack",
+            "Cron Jobs",
+            "Headless CMS",
+            "QA Automation",
+            "Site Monitoring",
+          ],
+        },
+        {
           title: "AI Translation Layer",
           eyebrow: "Localized content operations",
           description:
