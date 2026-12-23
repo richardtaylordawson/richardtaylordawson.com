@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { ExternalLink, GraduationCap } from "lucide-react";
 
 import { education } from "@/lib/site-content";
@@ -21,7 +20,7 @@ export function EducationList({
       }
     >
       {education.map((item) => (
-        <Link
+        <a
           href={item.href}
           className={
             isInline
@@ -72,7 +71,7 @@ export function EducationList({
               </span>
             </div>
           </div>
-        </Link>
+        </a>
       ))}
     </div>
   );
