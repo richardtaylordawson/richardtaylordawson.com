@@ -1,7 +1,6 @@
 module.exports = {
   siteMetadata: {
     title: `Richard Taylor Dawson`,
-    twitterHandle: `@richard_codes`,
     description: `My personal website & resume showcasing my experience and projects. Built using GatsbyJS, React and other open source tools & API's.`,
     siteUrl: `https://v1.richardtaylordawson.com`
   },
