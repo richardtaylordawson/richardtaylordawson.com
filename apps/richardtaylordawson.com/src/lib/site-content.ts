@@ -1226,11 +1226,18 @@ export const setupSections = [
 export const softwareSections = [
   {
     title: "AI",
-    items: ["Codex", "Cursor"],
+    items: ["Claude Code", "Codex"],
   },
   {
     title: "Build stack",
-    items: ["Next.js 16", "React 19", "Typescript", "Tailwind CSS"],
+    items: [
+      "Next.js 16",
+      "React 19",
+      "Typescript",
+      "Tailwind CSS",
+      "Vite",
+      "Convex",
+    ],
   },
   {
     title: "Product standards",
