@@ -10,7 +10,6 @@ export const SEO = ({ title, keywords = [], meta = [], pathname = `/` }) => {
       query {
         site {
           siteMetadata {
-            twitterHandle
             description
             siteUrl
           }
@@ -111,14 +110,6 @@ export const SEO = ({ title, keywords = [], meta = [], pathname = `/` }) => {
         {
           name: `twitter:card`,
           content: `summary_large_image`,
-        },
-        {
-          name: `twitter:site`,
-          content: site.siteMetadata.twitterHandle,
-        },
-        {
-          name: `twitter:creator`,
-          content: site.siteMetadata.twitterHandle,
         },
       ]
         .concat(
