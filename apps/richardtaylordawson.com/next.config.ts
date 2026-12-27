@@ -57,7 +57,7 @@ const nextConfig: NextConfig = {
       {
         protocol: "https",
         hostname: "yahtz.richardtaylordawson.com",
-        pathname: "/images/social-share.png",
+        pathname: "/images/social-share.jpg",
         search: "",
       },
       {

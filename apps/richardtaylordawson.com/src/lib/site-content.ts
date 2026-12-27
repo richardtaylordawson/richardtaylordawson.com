@@ -40,7 +40,7 @@ export const projects = [
     year: "2026",
     text: "A polished web version of a classic dice game, built around quick rounds, clear scoring, and a smooth play flow.",
     href: "https://yahtz.richardtaylordawson.com",
-    image: "https://yahtz.richardtaylordawson.com/images/social-share.png",
+    image: "https://yahtz.richardtaylordawson.com/images/social-share.jpg",
     cta: "Play Yahtz",
   },
   {
