@@ -17,7 +17,7 @@
 # next.js
 /.next/
 /out/
-/.turbo/
+**/.turbo/
 **/.next/
 **/out/
 **/.cache/
